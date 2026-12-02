@@ -1,0 +1,7 @@
+S6 supplement 2026-12-02 13:44:27
+XDPoS_getBlockInfoByEpochNum(1):
+{"jsonrpc":"2.0","id":2,"result":{"hash":"0xcaeab9ab13f3f5b630e61676969d9936fa3aa84f8e42dd4ccf017de6412d76e7","round":900,"firstBlock":899,"lastBlock":1798,"consensusVersion":"v2"}}
+eth_getTokenStats("0x2").v2.burned:
+0x1925fea2bd4400
+header sum over blocks 1..1798 (baseFee 12500000000 x gasUsed): 7078650000000000
+PASS S6 corrected: v2.burned 7078650000000000 == header formula sum

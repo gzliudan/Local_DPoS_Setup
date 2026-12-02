@@ -1,0 +1,22 @@
+S7 supplement 2026-12-02 14:16:20
+Phase B: pn2 runs bin/base/XDC (commit 47486da20e), pn0/pn1/pn3 run bin/new/XDC (commit 3f3abb1979).
+Osaka activates at block 150. A user transaction with gasPrice 13500000000 wei is mined at block 152.
+
+eth_getBlockByNumber 0x98 (152) on pn2 (old binary):
+  hash=0xcea3fa320258fad5f2b46ad3553149b532190d57e73ee6fc66e48f932cffb2e5
+  stateRoot=0x386369eba36b8530dab30c6851ce21274f92517766109b77b7066042dbc54a21
+  gasUsed=0x5208
+
+eth_getBlockByNumber 0x98 (152) on pn3 (new binary):
+  hash=0x4c4710060775b8ce6376e7a81fa66ad8a123c0e45cbcb20939db71eac1067b13
+  stateRoot=0xe73d7c767a0e332747e43e811bcb00ed1a5937b84b84f34d5238899680a74dbf
+  gasUsed=0x5208
+
+Same height, different hash and state root: the old binary credits the base fee to
+the owner, the new binary burns it. pn2 stays at 152 across a 12 second window
+while pn3 advances to 255; rounds in which pn2 proposes time out and are taken
+by the two upgraded masternodes.
+
+PASS S7 corrected: old node stops at the first post-Osaka user transaction block
+(152 here; 151 if that block is proposed by an upgraded node) while the upgraded
+nodes keep producing blocks.

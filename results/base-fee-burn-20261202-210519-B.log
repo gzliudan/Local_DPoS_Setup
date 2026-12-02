@@ -1,0 +1,279 @@
+phase B start 2026-12-02 21:05:19
+binaries: new=/tmp/burn-smoke-M0BhId/bin/new/XDC base=/tmp/burn-smoke-M0BhId/bin/base/XDC
+WARN [12-02|21:05:19.271] Unknown config environment variable      envvar=XDC
+INFO [12-02|21:05:19.278] Maximum peer count                       ETH=50 total=50
+INFO [12-02|21:05:19.279] Smartcard socket not found, disabling    err="stat /run/pcscd/pcscd.comm: no such file or directory"
+WARN [12-02|21:05:20.306] Unknown config environment variable      envvar=XDC
+INFO [12-02|21:05:20.314] Maximum peer count                       ETH=50 total=50
+INFO [12-02|21:05:20.314] Smartcard socket not found, disabling    err="stat /run/pcscd/pcscd.comm: no such file or directory"
+INFO [12-02|21:05:20.316] Set etherbase                            address=xdc000000000000000000000000000000000000ABcD
+INFO [12-02|21:05:20.316] Resolved chain config mismatch policy    value=exit
+INFO [12-02|21:05:20.317] Set global gas cap                       cap=50,000,000
+INFO [12-02|21:05:20.317] Set XDCX config                          DataDir=nodes/pn2/XDCx DBName=XDCdex
+INFO [12-02|21:05:20.318] Allocated cache and file handles         database=/tmp/burn-smoke-M0BhId/nodes/pn2/XDC/chaindata cache=16.00MiB handles=16
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=daoForkBlock old=<nil> new=<nil>
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=berlinBlock  old=<nil> new=0
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=londonBlock  old=<nil> new=0
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=mergeBlock   old=<nil> new=0
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=shanghaiBlock old=<nil> new=0
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=eip1559Block  old=<nil> new=0
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=cancunBlock   old=<nil> new=0
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=amsterdamBlock old=<nil> new=<nil>
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=tip2019Block   old=<nil> new=0
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=tipSigningBlock old=<nil> new=0
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=tipRandomizeBlock old=<nil> new=0
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=tipIncreaseMasternodesBlock old=<nil> new=0
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=denylistBlock               old=<nil> new=0
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=tipNoHalvingMNRewardBlock   old=<nil> new=0
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=tipXDCXBlock                old=<nil> new=0
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=tipXDCXLendingBlock         old=<nil> new=0
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=tipXDCXCancellationFeeBlock old=<nil> new=0
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=tipTRC21FeeBlock            old=<nil> new=0
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=gas50xBlock                 old=<nil> new=0
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=tipXDCXMinerDisableBlock    old=<nil> new=0
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=tipXDCXReceiverDisableBlock old=<nil> new=0
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=dynamicGasLimitBlock        old=<nil> new=0
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=tipFixedRewardBlock         old=<nil> new=0
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=tipUpgradePenaltyBlock      old=<nil> new=0
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=tipEpochHalvingBlock        old=<nil> new=<nil>
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=tipProportionalRewardBlock  old=<nil> new=<nil>
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=trc21IssuerSMC              old=0x0000000000000000000000000000000000000000 new=0x8c0faeb5C6bEd2129b8674F262Fd45c4e9468bee
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=xdcxListingSMC              old=0x0000000000000000000000000000000000000000 new=0xDE34dD0f536170993E8CFF639DdFfCF1A85D3E53
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=relayerRegistrationSMC      old=0x0000000000000000000000000000000000000000 new=0x16c63b79f9C8784168103C0b74E6A59EC2de4a02
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=lendingRegistrationSMC      old=0x0000000000000000000000000000000000000000 new=0x7D761afd7fF65a79E4173897594A194E3C506E57
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=daoForkSupport              old=false new=false
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=XDPoS.maxMasternodesV2      old=0     new=108
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=XDPoS.v2.switchEpoch        old=0     new=0
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=XDPoS.v2.config.maxProtectorNodes old=0     new=432
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=XDPoS.v2.config.maxObserverNodes  old=0     new=2000
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=XDPoS.v2.config.minimumMinerBlockPerEpoch old=0     new=5
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=XDPoS.v2.config.limitPenaltyEpoch old=0     new=5
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=XDPoS.v2.config.minimumSigningTx  old=0     new=30
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=XDPoS.v2.config.masternodeReward  old=0.000 new=63.420
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=XDPoS.v2.config.protectorReward   old=0.000 new=50.270
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=XDPoS.v2.config.observerReward    old=0.000 new=25.130
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=XDPoS.v2.config.expTimeoutConfig  old="ExpTimeoutConfig{Base: 0, MaxExponent: 0}" new="ExpTimeoutConfig{Base: 1, MaxExponent: 0}"
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=XDPoS.v2.config.maxProtectorNodes old=0     new=432
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=XDPoS.v2.config.maxObserverNodes  old=0     new=2000
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=XDPoS.v2.config.minimumMinerBlockPerEpoch old=0     new=5
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=XDPoS.v2.config.limitPenaltyEpoch old=0     new=5
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=XDPoS.v2.config.minimumSigningTx  old=0     new=30
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=XDPoS.v2.config.masternodeReward  old=0.000 new=63.420
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=XDPoS.v2.config.protectorReward   old=0.000 new=50.270
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=XDPoS.v2.config.observerReward    old=0.000 new=25.130
+INFO [12-02|21:05:20.324] Backfilled missing field                 field=XDPoS.v2.config.expTimeoutConfig  old="ExpTimeoutConfig{Base: 0, MaxExponent: 0}" new="ExpTimeoutConfig{Base: 1, MaxExponent: 0}"
+INFO [12-02|21:05:20.324] Writing custom genesis block
+INFO [12-02|21:05:20.326] Persisted trie from memory database      nodes=80 size=9.20KiB time="72.715µs" gcnodes=0 gcsize=0.00B gctime=0s livenodes=0 livesize=0.00B
+INFO [12-02|21:05:20.328] Persisted genesis metadata to database   reason=initialize_empty_database hash=0x1d2c99cb435bf505f8bd5f455882bf6d2fad95adb901947f25b222185bf2c94d chainId=5151
+INFO [12-02|21:05:20.328] Resolved chain config                    hash=0x1d2c99cb435bf505f8bd5f455882bf6d2fad95adb901947f25b222185bf2c94d chainId=5151 compatErr=<nil> err=<nil>
+INFO [12-02|21:05:20.328] Successfully wrote genesis state         database=chaindata hash=1d2c99..f2c94d
+WARN [12-02|21:05:20.392] Unknown config environment variable      envvar=XDC
+INFO [12-02|21:05:20.399] Maximum peer count                       ETH=50 total=50
+INFO [12-02|21:05:20.399] Smartcard socket not found, disabling    err="stat /run/pcscd/pcscd.comm: no such file or directory"
+WARN [12-02|21:05:21.399] Unknown config environment variable      envvar=XDC
+INFO [12-02|21:05:21.406] Maximum peer count                       ETH=50 total=50
+INFO [12-02|21:05:21.406] Smartcard socket not found, disabling    err="stat /run/pcscd/pcscd.comm: no such file or directory"
+INFO [12-02|21:05:21.407] Set etherbase                            address=xdc000000000000000000000000000000000000ABcD
+INFO [12-02|21:05:21.407] Resolved chain config mismatch policy    value=exit
+INFO [12-02|21:05:21.408] Set global gas cap                       cap=50,000,000
+INFO [12-02|21:05:21.408] Set XDCX config                          DataDir=nodes/pn0/XDCx DBName=XDCdex
+INFO [12-02|21:05:21.409] Allocated cache and file handles         database=/tmp/burn-smoke-M0BhId/nodes/pn0/XDC/chaindata cache=16.00MiB handles=16
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=daoForkBlock old=<nil> new=<nil>
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=berlinBlock  old=<nil> new=0
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=londonBlock  old=<nil> new=0
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=mergeBlock   old=<nil> new=0
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=shanghaiBlock old=<nil> new=0
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=eip1559Block  old=<nil> new=0
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=cancunBlock   old=<nil> new=0
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=amsterdamBlock old=<nil> new=<nil>
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=tip2019Block   old=<nil> new=0
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=tipSigningBlock old=<nil> new=0
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=tipRandomizeBlock old=<nil> new=0
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=tipIncreaseMasternodesBlock old=<nil> new=0
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=denylistBlock               old=<nil> new=0
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=tipNoHalvingMNRewardBlock   old=<nil> new=0
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=tipXDCXBlock                old=<nil> new=0
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=tipXDCXLendingBlock         old=<nil> new=0
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=tipXDCXCancellationFeeBlock old=<nil> new=0
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=tipTRC21FeeBlock            old=<nil> new=0
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=gas50xBlock                 old=<nil> new=0
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=tipXDCXMinerDisableBlock    old=<nil> new=0
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=tipXDCXReceiverDisableBlock old=<nil> new=0
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=dynamicGasLimitBlock        old=<nil> new=0
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=tipFixedRewardBlock         old=<nil> new=0
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=tipUpgradePenaltyBlock      old=<nil> new=0
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=tipEpochHalvingBlock        old=<nil> new=<nil>
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=tipProportionalRewardBlock  old=<nil> new=<nil>
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=trc21IssuerSMC              old=0x0000000000000000000000000000000000000000 new=0x8c0faeb5C6bEd2129b8674F262Fd45c4e9468bee
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=xdcxListingSMC              old=0x0000000000000000000000000000000000000000 new=0xDE34dD0f536170993E8CFF639DdFfCF1A85D3E53
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=relayerRegistrationSMC      old=0x0000000000000000000000000000000000000000 new=0x16c63b79f9C8784168103C0b74E6A59EC2de4a02
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=lendingRegistrationSMC      old=0x0000000000000000000000000000000000000000 new=0x7D761afd7fF65a79E4173897594A194E3C506E57
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=daoForkSupport              old=false new=false
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=XDPoS.maxMasternodesV2      old=0     new=108
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=XDPoS.v2.switchEpoch        old=0     new=0
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=XDPoS.v2.config.maxProtectorNodes old=0     new=432
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=XDPoS.v2.config.maxObserverNodes  old=0     new=2000
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=XDPoS.v2.config.minimumMinerBlockPerEpoch old=0     new=5
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=XDPoS.v2.config.limitPenaltyEpoch old=0     new=5
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=XDPoS.v2.config.minimumSigningTx  old=0     new=30
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=XDPoS.v2.config.masternodeReward  old=0.000 new=63.420
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=XDPoS.v2.config.protectorReward   old=0.000 new=50.270
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=XDPoS.v2.config.observerReward    old=0.000 new=25.130
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=XDPoS.v2.config.expTimeoutConfig  old="ExpTimeoutConfig{Base: 0, MaxExponent: 0}" new="ExpTimeoutConfig{Base: 1, MaxExponent: 0}"
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=XDPoS.v2.config.maxProtectorNodes old=0     new=432
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=XDPoS.v2.config.maxObserverNodes  old=0     new=2000
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=XDPoS.v2.config.minimumMinerBlockPerEpoch old=0     new=5
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=XDPoS.v2.config.limitPenaltyEpoch old=0     new=5
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=XDPoS.v2.config.minimumSigningTx  old=0     new=30
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=XDPoS.v2.config.masternodeReward  old=0.000 new=63.420
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=XDPoS.v2.config.protectorReward   old=0.000 new=50.270
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=XDPoS.v2.config.observerReward    old=0.000 new=25.130
+INFO [12-02|21:05:21.412] Backfilled missing field                 field=XDPoS.v2.config.expTimeoutConfig  old="ExpTimeoutConfig{Base: 0, MaxExponent: 0}" new="ExpTimeoutConfig{Base: 1, MaxExponent: 0}"
+INFO [12-02|21:05:21.412] Writing custom genesis block
+INFO [12-02|21:05:21.413] Persisted trie from memory database      nodes=80 size=9.20KiB time="79.332µs" gcnodes=0 gcsize=0.00B gctime=0s livenodes=0 livesize=0.00B
+INFO [12-02|21:05:21.414] Persisted genesis metadata to database   reason=initialize_empty_database hash=0x1d2c99cb435bf505f8bd5f455882bf6d2fad95adb901947f25b222185bf2c94d chainId=5151
+INFO [12-02|21:05:21.414] Resolved chain config                    hash=0x1d2c99cb435bf505f8bd5f455882bf6d2fad95adb901947f25b222185bf2c94d chainId=5151 compatErr=<nil> err=<nil>
+INFO [12-02|21:05:21.414] Successfully wrote genesis state         database=chaindata hash=1d2c99..f2c94d
+WARN [12-02|21:05:21.424] Unknown config environment variable      envvar=XDC
+INFO [12-02|21:05:21.430] Maximum peer count                       ETH=50 total=50
+INFO [12-02|21:05:21.431] Smartcard socket not found, disabling    err="stat /run/pcscd/pcscd.comm: no such file or directory"
+WARN [12-02|21:05:22.432] Unknown config environment variable      envvar=XDC
+INFO [12-02|21:05:22.439] Maximum peer count                       ETH=50 total=50
+INFO [12-02|21:05:22.440] Smartcard socket not found, disabling    err="stat /run/pcscd/pcscd.comm: no such file or directory"
+INFO [12-02|21:05:22.440] Set etherbase                            address=xdc000000000000000000000000000000000000ABcD
+INFO [12-02|21:05:22.440] Resolved chain config mismatch policy    value=exit
+INFO [12-02|21:05:22.441] Set global gas cap                       cap=50,000,000
+INFO [12-02|21:05:22.442] Set XDCX config                          DataDir=nodes/pn1/XDCx DBName=XDCdex
+INFO [12-02|21:05:22.442] Allocated cache and file handles         database=/tmp/burn-smoke-M0BhId/nodes/pn1/XDC/chaindata cache=16.00MiB handles=16
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=daoForkBlock old=<nil> new=<nil>
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=berlinBlock  old=<nil> new=0
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=londonBlock  old=<nil> new=0
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=mergeBlock   old=<nil> new=0
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=shanghaiBlock old=<nil> new=0
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=eip1559Block  old=<nil> new=0
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=cancunBlock   old=<nil> new=0
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=amsterdamBlock old=<nil> new=<nil>
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=tip2019Block   old=<nil> new=0
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=tipSigningBlock old=<nil> new=0
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=tipRandomizeBlock old=<nil> new=0
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=tipIncreaseMasternodesBlock old=<nil> new=0
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=denylistBlock               old=<nil> new=0
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=tipNoHalvingMNRewardBlock   old=<nil> new=0
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=tipXDCXBlock                old=<nil> new=0
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=tipXDCXLendingBlock         old=<nil> new=0
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=tipXDCXCancellationFeeBlock old=<nil> new=0
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=tipTRC21FeeBlock            old=<nil> new=0
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=gas50xBlock                 old=<nil> new=0
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=tipXDCXMinerDisableBlock    old=<nil> new=0
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=tipXDCXReceiverDisableBlock old=<nil> new=0
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=dynamicGasLimitBlock        old=<nil> new=0
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=tipFixedRewardBlock         old=<nil> new=0
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=tipUpgradePenaltyBlock      old=<nil> new=0
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=tipEpochHalvingBlock        old=<nil> new=<nil>
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=tipProportionalRewardBlock  old=<nil> new=<nil>
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=trc21IssuerSMC              old=0x0000000000000000000000000000000000000000 new=0x8c0faeb5C6bEd2129b8674F262Fd45c4e9468bee
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=xdcxListingSMC              old=0x0000000000000000000000000000000000000000 new=0xDE34dD0f536170993E8CFF639DdFfCF1A85D3E53
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=relayerRegistrationSMC      old=0x0000000000000000000000000000000000000000 new=0x16c63b79f9C8784168103C0b74E6A59EC2de4a02
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=lendingRegistrationSMC      old=0x0000000000000000000000000000000000000000 new=0x7D761afd7fF65a79E4173897594A194E3C506E57
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=daoForkSupport              old=false new=false
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=XDPoS.maxMasternodesV2      old=0     new=108
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=XDPoS.v2.switchEpoch        old=0     new=0
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=XDPoS.v2.config.maxProtectorNodes old=0     new=432
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=XDPoS.v2.config.maxObserverNodes  old=0     new=2000
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=XDPoS.v2.config.minimumMinerBlockPerEpoch old=0     new=5
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=XDPoS.v2.config.limitPenaltyEpoch old=0     new=5
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=XDPoS.v2.config.minimumSigningTx  old=0     new=30
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=XDPoS.v2.config.masternodeReward  old=0.000 new=63.420
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=XDPoS.v2.config.protectorReward   old=0.000 new=50.270
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=XDPoS.v2.config.observerReward    old=0.000 new=25.130
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=XDPoS.v2.config.expTimeoutConfig  old="ExpTimeoutConfig{Base: 0, MaxExponent: 0}" new="ExpTimeoutConfig{Base: 1, MaxExponent: 0}"
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=XDPoS.v2.config.maxProtectorNodes old=0     new=432
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=XDPoS.v2.config.maxObserverNodes  old=0     new=2000
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=XDPoS.v2.config.minimumMinerBlockPerEpoch old=0     new=5
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=XDPoS.v2.config.limitPenaltyEpoch old=0     new=5
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=XDPoS.v2.config.minimumSigningTx  old=0     new=30
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=XDPoS.v2.config.masternodeReward  old=0.000 new=63.420
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=XDPoS.v2.config.protectorReward   old=0.000 new=50.270
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=XDPoS.v2.config.observerReward    old=0.000 new=25.130
+INFO [12-02|21:05:22.454] Backfilled missing field                 field=XDPoS.v2.config.expTimeoutConfig  old="ExpTimeoutConfig{Base: 0, MaxExponent: 0}" new="ExpTimeoutConfig{Base: 1, MaxExponent: 0}"
+INFO [12-02|21:05:22.454] Writing custom genesis block
+INFO [12-02|21:05:22.456] Persisted trie from memory database      nodes=80 size=9.20KiB time="78.47µs" gcnodes=0 gcsize=0.00B gctime=0s livenodes=0 livesize=0.00B
+INFO [12-02|21:05:22.457] Persisted genesis metadata to database   reason=initialize_empty_database hash=0x1d2c99cb435bf505f8bd5f455882bf6d2fad95adb901947f25b222185bf2c94d chainId=5151
+INFO [12-02|21:05:22.457] Resolved chain config                    hash=0x1d2c99cb435bf505f8bd5f455882bf6d2fad95adb901947f25b222185bf2c94d chainId=5151 compatErr=<nil> err=<nil>
+INFO [12-02|21:05:22.457] Successfully wrote genesis state         database=chaindata hash=1d2c99..f2c94d
+WARN [12-02|21:05:22.465] Unknown config environment variable      envvar=XDC
+INFO [12-02|21:05:22.472] Maximum peer count                       ETH=50 total=50
+INFO [12-02|21:05:22.472] Smartcard socket not found, disabling    err="stat /run/pcscd/pcscd.comm: no such file or directory"
+WARN [12-02|21:05:23.457] Unknown config environment variable      envvar=XDC
+INFO [12-02|21:05:23.464] Maximum peer count                       ETH=50 total=50
+INFO [12-02|21:05:23.464] Smartcard socket not found, disabling    err="stat /run/pcscd/pcscd.comm: no such file or directory"
+INFO [12-02|21:05:23.465] Set etherbase                            address=xdc000000000000000000000000000000000000ABcD
+INFO [12-02|21:05:23.465] Resolved chain config mismatch policy    value=exit
+INFO [12-02|21:05:23.466] Set global gas cap                       cap=50,000,000
+INFO [12-02|21:05:23.466] Set XDCX config                          DataDir=nodes/pn3/XDCx DBName=XDCdex
+INFO [12-02|21:05:23.467] Allocated cache and file handles         database=/tmp/burn-smoke-M0BhId/nodes/pn3/XDC/chaindata cache=16.00MiB handles=16
+INFO [12-02|21:05:23.471] Backfilled missing field                 field=daoForkBlock old=<nil> new=<nil>
+INFO [12-02|21:05:23.471] Backfilled missing field                 field=berlinBlock  old=<nil> new=0
+INFO [12-02|21:05:23.471] Backfilled missing field                 field=londonBlock  old=<nil> new=0
+INFO [12-02|21:05:23.471] Backfilled missing field                 field=mergeBlock   old=<nil> new=0
+INFO [12-02|21:05:23.471] Backfilled missing field                 field=shanghaiBlock old=<nil> new=0
+INFO [12-02|21:05:23.471] Backfilled missing field                 field=eip1559Block  old=<nil> new=0
+INFO [12-02|21:05:23.471] Backfilled missing field                 field=cancunBlock   old=<nil> new=0
+INFO [12-02|21:05:23.471] Backfilled missing field                 field=amsterdamBlock old=<nil> new=<nil>
+INFO [12-02|21:05:23.471] Backfilled missing field                 field=tip2019Block   old=<nil> new=0
+INFO [12-02|21:05:23.471] Backfilled missing field                 field=tipSigningBlock old=<nil> new=0
+INFO [12-02|21:05:23.471] Backfilled missing field                 field=tipRandomizeBlock old=<nil> new=0
+INFO [12-02|21:05:23.471] Backfilled missing field                 field=tipIncreaseMasternodesBlock old=<nil> new=0
+INFO [12-02|21:05:23.471] Backfilled missing field                 field=denylistBlock               old=<nil> new=0
+INFO [12-02|21:05:23.471] Backfilled missing field                 field=tipNoHalvingMNRewardBlock   old=<nil> new=0
+INFO [12-02|21:05:23.471] Backfilled missing field                 field=tipXDCXBlock                old=<nil> new=0
+INFO [12-02|21:05:23.471] Backfilled missing field                 field=tipXDCXLendingBlock         old=<nil> new=0
+INFO [12-02|21:05:23.471] Backfilled missing field                 field=tipXDCXCancellationFeeBlock old=<nil> new=0
+INFO [12-02|21:05:23.471] Backfilled missing field                 field=tipTRC21FeeBlock            old=<nil> new=0
+INFO [12-02|21:05:23.471] Backfilled missing field                 field=gas50xBlock                 old=<nil> new=0
+INFO [12-02|21:05:23.471] Backfilled missing field                 field=tipXDCXMinerDisableBlock    old=<nil> new=0
+INFO [12-02|21:05:23.471] Backfilled missing field                 field=tipXDCXReceiverDisableBlock old=<nil> new=0
+INFO [12-02|21:05:23.472] Backfilled missing field                 field=dynamicGasLimitBlock        old=<nil> new=0
+INFO [12-02|21:05:23.472] Backfilled missing field                 field=tipFixedRewardBlock         old=<nil> new=0
+INFO [12-02|21:05:23.472] Backfilled missing field                 field=tipUpgradePenaltyBlock      old=<nil> new=0
+INFO [12-02|21:05:23.472] Backfilled missing field                 field=tipEpochHalvingBlock        old=<nil> new=<nil>
+INFO [12-02|21:05:23.472] Backfilled missing field                 field=tipProportionalRewardBlock  old=<nil> new=<nil>
+INFO [12-02|21:05:23.472] Backfilled missing field                 field=trc21IssuerSMC              old=0x0000000000000000000000000000000000000000 new=0x8c0faeb5C6bEd2129b8674F262Fd45c4e9468bee
+INFO [12-02|21:05:23.472] Backfilled missing field                 field=xdcxListingSMC              old=0x0000000000000000000000000000000000000000 new=0xDE34dD0f536170993E8CFF639DdFfCF1A85D3E53
+INFO [12-02|21:05:23.472] Backfilled missing field                 field=relayerRegistrationSMC      old=0x0000000000000000000000000000000000000000 new=0x16c63b79f9C8784168103C0b74E6A59EC2de4a02
+INFO [12-02|21:05:23.472] Backfilled missing field                 field=lendingRegistrationSMC      old=0x0000000000000000000000000000000000000000 new=0x7D761afd7fF65a79E4173897594A194E3C506E57
+INFO [12-02|21:05:23.472] Backfilled missing field                 field=daoForkSupport              old=false new=false
+INFO [12-02|21:05:23.472] Backfilled missing field                 field=XDPoS.maxMasternodesV2      old=0     new=108
+INFO [12-02|21:05:23.472] Backfilled missing field                 field=XDPoS.v2.switchEpoch        old=0     new=0
+INFO [12-02|21:05:23.472] Backfilled missing field                 field=XDPoS.v2.config.maxProtectorNodes old=0     new=432
+INFO [12-02|21:05:23.472] Backfilled missing field                 field=XDPoS.v2.config.maxObserverNodes  old=0     new=2000
+INFO [12-02|21:05:23.472] Backfilled missing field                 field=XDPoS.v2.config.minimumMinerBlockPerEpoch old=0     new=5
+INFO [12-02|21:05:23.472] Backfilled missing field                 field=XDPoS.v2.config.limitPenaltyEpoch old=0     new=5
+INFO [12-02|21:05:23.472] Backfilled missing field                 field=XDPoS.v2.config.minimumSigningTx  old=0     new=30
+INFO [12-02|21:05:23.472] Backfilled missing field                 field=XDPoS.v2.config.masternodeReward  old=0.000 new=63.420
+INFO [12-02|21:05:23.472] Backfilled missing field                 field=XDPoS.v2.config.protectorReward   old=0.000 new=50.270
+INFO [12-02|21:05:23.472] Backfilled missing field                 field=XDPoS.v2.config.observerReward    old=0.000 new=25.130
+INFO [12-02|21:05:23.472] Backfilled missing field                 field=XDPoS.v2.config.expTimeoutConfig  old="ExpTimeoutConfig{Base: 0, MaxExponent: 0}" new="ExpTimeoutConfig{Base: 1, MaxExponent: 0}"
+INFO [12-02|21:05:23.472] Backfilled missing field                 field=XDPoS.v2.config.maxProtectorNodes old=0     new=432
+INFO [12-02|21:05:23.472] Backfilled missing field                 field=XDPoS.v2.config.maxObserverNodes  old=0     new=2000
+INFO [12-02|21:05:23.472] Backfilled missing field                 field=XDPoS.v2.config.minimumMinerBlockPerEpoch old=0     new=5
+INFO [12-02|21:05:23.472] Backfilled missing field                 field=XDPoS.v2.config.limitPenaltyEpoch old=0     new=5
+INFO [12-02|21:05:23.472] Backfilled missing field                 field=XDPoS.v2.config.minimumSigningTx  old=0     new=30
+INFO [12-02|21:05:23.472] Backfilled missing field                 field=XDPoS.v2.config.masternodeReward  old=0.000 new=63.420
+INFO [12-02|21:05:23.472] Backfilled missing field                 field=XDPoS.v2.config.protectorReward   old=0.000 new=50.270
+INFO [12-02|21:05:23.472] Backfilled missing field                 field=XDPoS.v2.config.observerReward    old=0.000 new=25.130
+INFO [12-02|21:05:23.472] Backfilled missing field                 field=XDPoS.v2.config.expTimeoutConfig  old="ExpTimeoutConfig{Base: 0, MaxExponent: 0}" new="ExpTimeoutConfig{Base: 1, MaxExponent: 0}"
+INFO [12-02|21:05:23.472] Writing custom genesis block
+INFO [12-02|21:05:23.473] Persisted trie from memory database      nodes=80 size=9.20KiB time="62.466µs" gcnodes=0 gcsize=0.00B gctime=0s livenodes=0 livesize=0.00B
+INFO [12-02|21:05:23.474] Persisted genesis metadata to database   reason=initialize_empty_database hash=0x1d2c99cb435bf505f8bd5f455882bf6d2fad95adb901947f25b222185bf2c94d chainId=5151
+INFO [12-02|21:05:23.474] Resolved chain config                    hash=0x1d2c99cb435bf505f8bd5f455882bf6d2fad95adb901947f25b222185bf2c94d chainId=5151 compatErr=<nil> err=<nil>
+INFO [12-02|21:05:23.474] Successfully wrote genesis state         database=chaindata hash=1d2c99..f2c94d
+PASS rpc up head=3
+PASS B reached burn fork at 300
+send attempt 1 at 13500000000 failed: 
+B tx at block 303, pn2 should stop at 302
+PASS S7 chain advanced to 313
+PASS S7 pn2 stuck at 302/302 (want 302)
+PASS S7 new nodes at 315
+phase B end 2026-12-02 21:18:30 log=results/base-fee-burn-20261202-210519-B.log
+EVIDENCE S7 fork filter: pn2 rejected peers with "Fork ID rejected - local incompatible or needs update" at 21:16:15/21:16:20/21:16:45; pn2 head stayed at 302 while new nodes reached 315
